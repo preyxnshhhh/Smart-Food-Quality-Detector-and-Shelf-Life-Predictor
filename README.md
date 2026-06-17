@@ -1,0 +1,1 @@
+# Smart-Food-Quality-Detector-and-Shelf-Life-Predictor
